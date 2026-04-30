@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@100..800&family=Fjalla+One&family=Sekuya&display=swap');
+
+html{
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+body{
+    font-family: "Anek Bangla", sans-serif;
+    color: white;
+    background-color: #0b0f19;
+}

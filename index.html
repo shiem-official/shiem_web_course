@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shiem Web Course</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        @keyframes loading {
+            0% {
+                width: 0%;
+            }
+
+            50% {
+                width: 70%;
+            }
+
+            100% {
+                width: 100%;
+            }
+        }
+
+        .animate-loading {
+            animation: loading 2s ease-in-out infinite;
+        }
+    </style>
+
+</head>
+
+<body>
+    <!-- 🔥 Loader -->
+    <div id="loader" class="fixed inset-0 z-[9999] bg-[#0b0f19] flex items-center justify-center">
+
+        <div class="text-center">
+
+            <!-- Logo Circle -->
+            <div
+                class="w-20 h-20 mx-auto mb-6 rounded-full bg-[#111827] border border-white/10 flex items-center justify-center relative overflow-hidden">
+
+                <!-- Pulse Ring -->
+                <div class="absolute inset-0 rounded-full border-2 border-green-500 animate-ping opacity-30"></div>
+
+                <!-- Inner Logo -->
+                <span class="text-2xl font-bold text-green-400"><img src="images/myphoto.jpeg" alt=""></span>
+                <!-- <span class="text-2xl font-bold text-green-400">S</span> -->
+            </div>
+
+            <!-- Brand Name -->
+            <h2 class="text-xl font-semibold mb-2">
+                Shiem<span class="text-green-400">Academy</span>
+            </h2>
+
+            <!-- Loading Text -->
+            <p class="text-gray-400 text-sm mb-4">
+                Loading your future... 🚀
+            </p>
+
+            <!-- Progress Bar -->
+            <div class="w-56 h-2 bg-[#111827] rounded-full overflow-hidden mx-auto">
+                <div class="h-full bg-green-500 animate-loading"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- 🔥 Navbar -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 bg-[#0b0f19]">
+
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+            <!-- Logo -->
+            <h1 class="text-2xl font-semibold tracking-wide">
+                Shiem<span class="text-green-400">Academy</span>
+            </h1>
+
+            <!-- Desktop Menu -->
+            <ul class="hidden md:flex gap-8 text-sm text-gray-300">
+                <li><a href="#" class="hover:text-white transition">Home</a></li>
+                <li><a href="#modules" class="hover:text-white transition">Modules</a></li>
+                <li><a href="#pricing" class="hover:text-white transition">Pricing</a></li>
+                <li><a href="#contact" class="hover:text-white transition">Contact</a></li>
+            </ul>
+
+            <!-- CTA -->
+            <a href="#contact"
+                class="hidden md:block bg-green-500 hover:bg-green-600 px-5 py-2 rounded-xl text-sm font-medium shadow-lg transition">
+                Join Now
+            </a>
+
+            <!-- Mobile Button -->
+            <button id="menuBtn" class="md:hidden relative w-8 h-8 flex items-center justify-center">
+
+                <!-- Hamburger -->
+                <div id="hamburger" class="space-y-1 transition-all duration-300">
+                    <span class="block w-6 h-0.5 bg-white"></span>
+                    <span class="block w-6 h-0.5 bg-white"></span>
+                    <span class="block w-6 h-0.5 bg-white"></span>
+                </div>
+
+                <!-- Close Icon -->
+                <div id="closeIcon" class="absolute hidden">
+                    ✕
+                </div>
+
+            </button>
+
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu"
+            class="absolute left-0 w-full px-6 mt-2 opacity-0 pointer-events-none translate-y-[-10px] transition-all duration-300">
+
+            <div class="bg-[#111827]/90 backdrop-blur-xl border border-white/10 rounded-2xl p-5 shadow-lg space-y-4">
+
+                <a href="#" class="block text-gray-300 hover:text-white menu-link">Home</a>
+                <a href="#modules" class="block text-gray-300 hover:text-white menu-link">Modules</a>
+                <a href="#pricing" class="block text-gray-300 hover:text-white menu-link">Pricing</a>
+                <a href="#contact" class="block text-gray-300 hover:text-white menu-link">Contact</a>
+
+                <a href="#contact"
+                    class="block text-center mt-4 bg-green-500 hover:bg-green-600 py-2 rounded-xl menu-link">
+                    Join Now
+                </a>
+
+            </div>
+        </div>
+
+    </nav>
+
+
+    <!-- 🚀 Hero -->
+    <section class="min-h-screen flex items-center px-6 pt-28">
+
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+
+            <!-- Left -->
+            <div>
+                <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-6">
+                    Web Design এ problem হচ্ছে?<br>
+                    <span class="text-green-400">Fix it in 30 Days</span> 🚀
+                </h1>
+
+                <p class="text-gray-400 mb-6 text-lg">
+                    Polytechnic students দের জন্য practical course 👇<br>
+                    Step-by-step শিখে real project build করতে পারবা easily.
+                </p>
+
+                <!-- Features -->
+                <div class="flex flex-wrap gap-3 mb-6 text-sm">
+                    <span class="bg-white/5 border border-white/10 px-4 py-2 rounded-xl">✔ Beginner Friendly</span>
+                    <span class="bg-white/5 border border-white/10 px-4 py-2 rounded-xl">✔ Bangla + English</span>
+                    <span class="bg-white/5 border border-white/10 px-4 py-2 rounded-xl">✔ Live Support</span>
+                </div>
+
+                <!-- Buttons -->
+                <div class="flex gap-4">
+                    <a href="#contact"
+                        class="bg-green-500 hover:bg-green-600 px-6 py-3 rounded-xl shadow-lg transition">
+                        Join Now
+                    </a>
+
+                    <a href="#modules" class="border border-white/20 px-6 py-3 rounded-xl hover:bg-white/5 transition">
+                        View Modules
+                    </a>
+                </div>
+            </div>
+
+
+            <!-- Right Card -->
+            <div class="relative">
+
+                <div
+                    class="bg-[#111827] border border-white/10 backdrop-blur-xl rounded-2xl p-6 shadow-lg hover:scale-105 transition">
+
+                    <img src="https://cdn.dribbble.com/userupload/24401260/file/original-7b140cfc0d5ebd60787375281a68d9cf.gif"
+                        class="rounded-xl mb-4" />
+                    <!-- https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif -->
+
+                    <h3 class="text-lg font-semibold mb-2">Start Learning Today 💻</h3>
+
+                    <p class="text-sm text-gray-400">
+                        HTML, CSS, Tailwind দিয়ে real website build করতে শিখো.
+                    </p>
+
+                </div>
+
+                <!-- Glow -->
+                <div class="absolute -top-10 right-0 w-40 h-40 bg-green-500/20 blur-3xl"></div>
+                <div class="absolute -bottom-10 left-0 w-40 h-40 bg-green-500/10 blur-3xl"></div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 😓 Problem → 💡 Solution Section -->
+    <section class="py-20 px-6">
+
+        <div class="max-w-7xl mx-auto text-center mb-14">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                কেন Web Design বুঝতে সমস্যা হচ্ছে? 😓
+            </h2>
+            <p class="text-gray-400">
+                তুমি একা না… বেশিরভাগ student এই একই সমস্যায় পড়ে 👇
+            </p>
+        </div>
+
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10">
+
+            <!-- ❌ Problems -->
+            <div class="bg-[#111827] border border-white/10 rounded-2xl p-8 shadow-lg">
+
+                <h3 class="text-xl font-semibold mb-6 text-red-400">
+                    ❌ Common Problems
+                </h3>
+
+                <ul class="space-y-4 text-gray-300">
+
+                    <li class="flex items-start gap-3">
+                        <span class="text-red-400">✖</span>
+                        Class এ শুধু theory, practical নাই
+                    </li>
+
+                    <li class="flex items-start gap-3">
+                        <span class="text-red-400">✖</span>
+                        HTML/CSS বুঝতে গেলে confusing লাগে
+                    </li>
+
+                    <li class="flex items-start gap-3">
+                        <span class="text-red-400">✖</span>
+                        Proper guideline না থাকায় stuck হয়ে যাও
+                    </li>
+
+                    <li class="flex items-start gap-3">
+                        <span class="text-red-400">✖</span>
+                        YouTube এ random tutorial দেখে clear না
+                    </li>
+
+                    <li class="flex items-start gap-3">
+                        <span class="text-red-400">✖</span>
+                        Exam & viva নিয়ে tension 😩
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- ✅ Solutions -->
+            <div class="bg-[#111827] border border-green-500/20 rounded-2xl p-8 shadow-lg relative overflow-hidden">
+
+                <div class="absolute top-0 right-0 w-32 h-32 bg-green-500/10 blur-2xl"></div>
+
+                <h3 class="text-xl font-semibold mb-6 text-green-400">
+                    ✅ How I Will Help You
+                </h3>
+
+                <ul class="space-y-4 text-gray-300">
+
+                    <li class="flex items-start gap-3">
+                        <span class="text-green-400">✔</span>
+                        Step-by-step structured learning system
+                    </li>
+
+                    <li class="flex items-start gap-3">
+                        <span class="text-green-400">✔</span>
+                        Live coding + real project based শেখানো
+                    </li>
+
+                    <li class="flex items-start gap-3">
+                        <span class="text-green-400">✔</span>
+                        Simple Bangla + English explanation
+                    </li>
+
+                    <li class="flex items-start gap-3">
+                        <span class="text-green-400">✔</span>
+                        Personal support (problem হলে help)
+                    </li>
+
+                    <li class="flex items-start gap-3">
+                        <span class="text-green-400">✔</span>
+                        Exam & viva preparation guide
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- Bottom CTA -->
+        <div class="text-center mt-14">
+            <p class="text-gray-400 mb-4">
+                এখনো confused? Start করলেই বুঝতে পারবা difference 🚀
+            </p>
+
+            <a href="#contact"
+                class="bg-green-500 hover:bg-green-600 px-6 py-3 rounded-xl shadow-lg transition inline-block">
+                Join Now
+            </a>
+        </div>
+
+    </section>
+
+    <!-- 📚 Modules Section -->
+    <section id="modules" class="py-20 px-6 bg-[#0b0f19]">
+
+        <!-- Heading -->
+        <div class="max-w-7xl mx-auto text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                Course Modules 📚
+            </h2>
+            <p class="text-gray-400">
+                Step-by-step roadmap — Beginner থেকে real project পর্যন্ত 🚀
+            </p>
+        </div>
+
+        <!-- Modules Grid -->
+        <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Module 1 -->
+            <div
+                class="bg-[#111827] border border-white/10 rounded-2xl p-6 shadow-lg hover:scale-105 transition relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-24 h-24 bg-green-500/10 blur-2xl"></div>
+
+                <span class="text-green-400 text-sm">Module 01</span>
+                <h3 class="text-xl font-semibold mt-2 mb-3">HTML Basics</h3>
+                <p class="text-gray-400 text-sm">
+                    Structure of website, tags, forms, semantic layout — complete foundation.
+                </p>
+            </div>
+
+            <!-- Module 2 -->
+            <div class="bg-[#111827] border border-white/10 rounded-2xl p-6 shadow-lg hover:scale-105 transition">
+                <span class="text-green-400 text-sm">Module 02</span>
+                <h3 class="text-xl font-semibold mt-2 mb-3">CSS Fundamentals</h3>
+                <p class="text-gray-400 text-sm">
+                    Styling, colors, spacing, fonts — design control from scratch.
+                </p>
+            </div>
+
+            <!-- Module 3 -->
+            <div class="bg-[#111827] border border-white/10 rounded-2xl p-6 shadow-lg hover:scale-105 transition">
+                <span class="text-green-400 text-sm">Module 03</span>
+                <h3 class="text-xl font-semibold mt-2 mb-3">Flexbox & Grid</h3>
+                <p class="text-gray-400 text-sm">
+                    Layout system শিখে responsive website বানানো easily.
+                </p>
+            </div>
+
+            <!-- Module 04 -->
+            <div class="bg-[#111827] border border-white/10 rounded-2xl p-6 shadow-lg hover:scale-105 transition">
+                <span class="text-green-400 text-sm">Module 07</span>
+                <h3 class="text-xl font-semibold mt-2 mb-3">Bootstrap Basics</h3>
+                <p class="text-gray-400 text-sm">
+                    Pre-built components use করে দ্রুত responsive layout তৈরি করা.
+                </p>
+            </div>
+
+            <!-- Module 5 -->
+            <div class="bg-[#111827] border border-white/10 rounded-2xl p-6 shadow-lg hover:scale-105 transition">
+                <span class="text-green-400 text-sm">Module 04</span>
+                <h3 class="text-xl font-semibold mt-2 mb-3">Tailwind CSS</h3>
+                <p class="text-gray-400 text-sm">
+                    Fast UI design with modern utility-first framework.
+                </p>
+            </div>
+
+            <!-- Module 06 -->
+            <div class="bg-[#111827] border border-white/10 rounded-2xl p-6 shadow-lg hover:scale-105 transition">
+                <span class="text-green-400 text-sm">Module 08</span>
+                <h3 class="text-xl font-semibold mt-2 mb-3">JavaScript Basics</h3>
+                <p class="text-gray-400 text-sm">
+                    Website interactive করা — DOM, events, basic logic easily বুঝানো.
+                </p>
+            </div>
+
+            <!-- Module 7 -->
+            <div class="bg-[#111827] border border-white/10 rounded-2xl p-6 shadow-lg hover:scale-105 transition">
+                <span class="text-green-400 text-sm">Module 05</span>
+                <h3 class="text-xl font-semibold mt-2 mb-3">Real Project</h3>
+                <p class="text-gray-400 text-sm">
+                    Portfolio website build from scratch — step-by-step guidance.
+                </p>
+            </div>
+
+            <!-- Module 8 -->
+            <div class="bg-[#111827] border border-white/10 rounded-2xl p-6 shadow-lg hover:scale-105 transition">
+                <span class="text-green-400 text-sm">Module 06</span>
+                <h3 class="text-xl font-semibold mt-2 mb-3">GitHub Hosting</h3>
+                <p class="text-gray-400 text-sm">
+                    Website live করা + portfolio share করার system.
+                </p>
+            </div>
+
+
+
+
+
+            <!-- Module 09 -->
+            <div
+                class="bg-[#111827] border border-white/10 rounded-2xl p-6 shadow-lg hover:scale-105 transition relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-24 h-24 bg-green-500/10 blur-2xl"></div>
+
+                <span class="text-green-400 text-sm">Module 09</span>
+                <h3 class="text-xl font-semibold mt-2 mb-3">Freelancing Guide 💰</h3>
+                <p class="text-gray-400 text-sm">
+                    Fiverr/Upwork শুরু, client handle, portfolio setup — earning roadmap.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Bottom Highlight -->
+        <div class="text-center mt-16">
+            <p class="text-gray-400 mb-4">
+                শুধু theory না — complete practical roadmap 🔥
+            </p>
+
+            <a href="#pricing" class="bg-green-500 hover:bg-green-600 px-6 py-3 rounded-xl shadow-lg transition">
+                See Pricing
+            </a>
+        </div>
+
+    </section>
+
+    <!-- 💰 Pricing Section -->
+    <section id="pricing" class="py-20 px-6 bg-[#0b0f19]">
+
+        <!-- Heading -->
+        <div class="max-w-7xl mx-auto text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                Course Pricing 💰
+            </h2>
+            <p class="text-gray-400">
+                Flexible payment — তোমার সুবিধা মতো choose করো 👇
+            </p>
+        </div>
+
+        <!-- Pricing Cards -->
+        <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-8">
+
+            <!-- Monthly Plan -->
+            <div class="bg-[#111827] border border-white/10 rounded-2xl p-8 shadow-lg hover:scale-105 transition">
+
+                <h3 class="text-xl font-semibold mb-2">Monthly Plan</h3>
+                <p class="text-gray-400 text-sm mb-6">Pay as you learn</p>
+
+                <h1 class="text-4xl font-bold mb-4">
+                    1000৳ <span class="text-lg text-gray-400">/ month</span>
+                </h1>
+
+                <ul class="space-y-3 text-gray-300 mb-6">
+                    <li>✔ যতদিন course চলবে ততদিন pay করতে হবে</li>
+                    <li>✔ All modules access</li>
+                    <li>✔ Live support</li>
+                    <li>✔ Flexible payment</li>
+                </ul>
+
+                <a href="#contact" class="block text-center bg-green-500 hover:bg-green-600 py-3 rounded-xl transition">
+                    Start Monthly
+                </a>
+
+            </div>
+
+
+            <!-- Prepaid Plan (Highlight) -->
+            <div
+                class="bg-[#111827] border-2 border-green-500 rounded-2xl p-8 shadow-lg hover:scale-105 transition relative overflow-hidden">
+
+                <!-- Badge -->
+                <span class="absolute top-4 right-4 bg-green-500 text-xs px-3 py-1 rounded-full">
+                    Best Value
+                </span>
+
+                <h3 class="text-xl font-semibold mb-2">3 Month Plan</h3>
+                <p class="text-gray-400 text-sm mb-6">Save more with prepaid</p>
+
+                <h1 class="text-4xl font-bold mb-4">
+                    2500৳ <span class="text-lg text-gray-400">/ 3 months</span>
+                </h1>
+
+                <ul class="space-y-3 text-gray-300 mb-6">
+                    <li>✔ Fixed within 3 months</li>
+                    <li>✔ All modules access</li>
+                    <li>✔ Live + priority support</li>
+                    <li>✔ Save 500৳ 🔥</li>
+                </ul>
+
+                <a href="#contact" class="block text-center bg-green-500 hover:bg-green-600 py-3 rounded-xl transition">
+                    Get Started
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Extra Note -->
+        <div class="text-center mt-12">
+            <p class="text-gray-400 text-sm">
+                ⚠ Limited seats — personal support নিশ্চিত করতে student limit রাখা হয়েছে
+            </p>
+        </div>
+
+    </section>
+
+    <!-- 🧑‍🏫 Instructor Section -->
+    <section class="py-20 px-6 bg-[#0b0f19]">
+
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+
+            <!-- 👤 Image -->
+            <div class="relative">
+                <div class="bg-[#111827] border border-white/10 rounded-2xl p-4 shadow-lg">
+
+                    <img src="images/myphoto.jpeg" alt="Instructor" class="rounded-xl w-full object-cover">
+
+                </div>
+
+                <!-- Glow -->
+                <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-green-500/20 blur-2xl"></div>
+            </div>
+
+
+            <!-- 📝 Content -->
+            <div>
+
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                    তোমার Instructor কে? 👨‍💻
+                </h2>
+
+                <p class="text-gray-400 mb-6">
+                    আমি <span class="text-green-400 font-semibold">Shiem</span> —
+                    2+ year experience নিয়ে web design & client handling এ কাজ করছি।
+                </p>
+
+                <!-- Highlights -->
+                <div class="space-y-4 mb-6 text-gray-300">
+
+                    <div class="flex items-start gap-3">
+                        <span class="text-green-400">✔</span>
+                        Real client project এ কাজ করার experience
+                    </div>
+
+                    <div class="flex items-start gap-3">
+                        <span class="text-green-400">✔</span>
+                        Beginner student দের সহজভাবে শেখানোর experience
+                    </div>
+
+                    <div class="flex items-start gap-3">
+                        <span class="text-green-400">✔</span>
+                        Step-by-step structured শেখানোর system
+                    </div>
+
+                    <div class="flex items-start gap-3">
+                        <span class="text-green-400">✔</span>
+                        Friendly support — problem হলে direct help
+                    </div>
+
+                </div>
+
+                <!-- Personal Note -->
+                <div class="bg-[#111827] border border-white/10 rounded-xl p-4 text-sm text-gray-400 mb-6">
+                    💬 “Ami jani beginner der kothay problem hoy — tai ami ekdom basic theke clear kore shikhai.”
+                </div>
+
+                <!-- CTA -->
+                <a href="#contact"
+                    class="bg-green-500 hover:bg-green-600 px-6 py-3 rounded-xl shadow-lg transition inline-block">
+                    Join My Course
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ❓ FAQ Section -->
+    <section id="faq" class="py-20 px-6 bg-[#0b0f19]">
+
+        <!-- Heading -->
+        <div class="max-w-4xl mx-auto text-center mb-14">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                Frequently Asked Questions ❓
+            </h2>
+            <p class="text-gray-400">
+                Course নিয়ে common প্রশ্নগুলোর উত্তর 👇
+            </p>
+        </div>
+
+        <!-- FAQ Container -->
+        <div class="max-w-3xl mx-auto space-y-4">
+
+            <!-- Item -->
+            <div class="faq-item bg-[#111827] border border-white/10 rounded-2xl overflow-hidden">
+                <button class="faq-btn w-full flex justify-between items-center p-5 text-left">
+                    <span>Do I need any prior experience?</span>
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 px-5 text-gray-400">
+                    না, একদম beginner হলেও সমস্যা নাই। Basic থেকে step-by-step শেখানো হবে।
+                </div>
+            </div>
+
+            <!-- Item -->
+            <div class="faq-item bg-[#111827] border border-white/10 rounded-2xl overflow-hidden">
+                <button class="faq-btn w-full flex justify-between items-center p-5 text-left">
+                    <span>Course কি online নাকি offline?</span>
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 px-5 text-gray-400">
+                    Course online + Offline হবে, যাতে তুমি যেকোনো জায়গা থেকে join করতে পারো।
+                </div>
+            </div>
+
+            <!-- Item -->
+            <div class="faq-item bg-[#111827] border border-white/10 rounded-2xl overflow-hidden">
+                <button class="faq-btn w-full flex justify-between items-center p-5 text-left">
+                    <span>Support কি পাবো?</span>
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 px-5 text-gray-400">
+                    অবশ্যই! Problem হলে direct support দেওয়া হবে (message/call)।
+                </div>
+            </div>
+
+            <!-- Item -->
+            <div class="faq-item bg-[#111827] border border-white/10 rounded-2xl overflow-hidden">
+                <button class="faq-btn w-full flex justify-between items-center p-5 text-left">
+                    <span>Course কতদিন চলবে?</span>
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 px-5 text-gray-400">
+                    সাধারণত 3 months এর মধ্যে complete করা হবে (topic অনুযায়ী)।
+                </div>
+            </div>
+
+            <!-- Item -->
+            <div class="faq-item bg-[#111827] border border-white/10 rounded-2xl overflow-hidden">
+                <button class="faq-btn w-full flex justify-between items-center p-5 text-left">
+                    <span>আমি কি earning শুরু করতে পারবো?</span>
+                    <span class="icon">+</span>
+                </button>
+                <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 px-5 text-gray-400">
+                    হ্যাঁ, proper practice করলে freelancing শুরু করার guideline দেওয়া হবে।
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ⭐ Testimonial Section -->
+    <section class="py-20 px-6 bg-[#0b0f19]">
+
+        <!-- Heading -->
+        <div class="max-w-6xl mx-auto text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                Student Feedback ⭐
+            </h2>
+            <p class="text-gray-400">
+                যারা already শিখছে তারা কী বলছে 👇
+            </p>
+        </div>
+
+        <!-- Cards -->
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8">
+
+            <!-- Testimonial 1 -->
+            <div class="bg-[#111827] border border-white/10 rounded-2xl p-6 shadow-lg hover:scale-105 transition">
+
+                <!-- User Info -->
+                <div class="flex items-center gap-4 mb-4">
+                    <img src="images/tanbir.png" class="w-12 h-12 rounded-full border border-white/10">
+
+                    <div>
+                        <h4 class="font-semibold">Tanbir Ahmed</h4>
+                        <p class="text-sm text-gray-400">TPI CST 3rd</p>
+                    </div>
+                </div>
+
+                <!-- Review -->
+                <p class="text-gray-300 text-sm mb-4">
+                    “আগে HTML/CSS কিছুই বুঝতাম না। এখন নিজের portfolio site বানাই ফেলছি 😮
+                    Explanation গুলো অনেক easy ছিল।”
+                </p>
+
+                <!-- Stars -->
+                <div class="text-green-400 text-sm">★★★★★</div>
+
+            </div>
+
+
+            <!-- Testimonial 2 -->
+            <div
+                class="bg-[#111827] border border-white/10 rounded-2xl p-6 shadow-lg hover:scale-105 transition relative overflow-hidden">
+
+                <div class="absolute top-0 right-0 w-24 h-24 bg-green-500/10 blur-2xl"></div>
+
+                <!-- User Info -->
+                <div class="flex items-center gap-4 mb-4">
+                    <img src="images/somor.jpg" class="w-12 h-12 rounded-full border border-white/10">
+
+                    <div>
+                        <h4 class="font-semibold">Somor Sarkar</h4>
+                        <p class="text-sm text-gray-400">TPI CST 5th</p>
+                    </div>
+                </div>
+
+                <!-- Review -->
+                <p class="text-gray-300 text-sm mb-4">
+                    “YouTube দেখে confused ছিলাম 😓
+                    এই course টা structured হওয়ায় step-by-step clear হয়ে গেছে।
+                    Support টাও অনেক fast!”
+                </p>
+
+                <!-- Stars -->
+                <div class="text-green-400 text-sm">★★★★★</div>
+
+            </div>
+
+        </div>
+
+        <!-- Bottom CTA -->
+        <div class="text-center mt-12">
+            <p class="text-gray-400 mb-4">
+                তুমি next success story হতে পারো 🚀
+            </p>
+
+            <a href="#contact" class="bg-green-500 hover:bg-green-600 px-6 py-3 rounded-xl shadow-lg transition">
+                Join Now
+            </a>
+        </div>
+
+    </section>
+
+    <!-- 📞 Contact Section -->
+    <section id="contact" class="py-20 px-6 bg-[#0b0f19]">
+
+        <div class="max-w-5xl mx-auto text-center">
+
+            <!-- Heading -->
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                Ready to Start? 🚀
+            </h2>
+
+            <p class="text-gray-400 mb-10">
+                এখনই join করো — limited seat available 👇
+            </p>
+
+            <!-- Glass Card -->
+            <div class="bg-[#111827] border border-white/10 rounded-2xl p-10 shadow-lg">
+
+                <!-- CTA Buttons -->
+                <div class="flex flex-col md:flex-row gap-6 justify-center mb-8">
+
+                    <!-- Google Form -->
+                    <a href="https://forms.gle/6bg4WbXWAQEsozJ96" target="_blank"
+                        class="bg-green-500 hover:bg-green-600 px-8 py-4 rounded-xl text-lg font-semibold shadow-lg transition">
+                        Apply Now (Google Form)
+                    </a>
+
+                    <!-- WhatsApp -->
+                    <a href="https://wa.me/88001820010217?text=Hi!%20Looking%20for%20some%20guidance" target="_blank"
+                        class="border border-green-500 text-green-400 hover:bg-green-500 hover:text-white px-8 py-4 rounded-xl text-lg transition">
+                        WhatsApp Now
+                    </a>
+
+                </div>
+
+                <!-- Contact Info -->
+                <div class="text-gray-400 text-sm space-y-2">
+                    <p>📞 Phone: 01820010217</p>
+                    <p>📧 Email: shiemofficial222@gmail.com</p>
+                    <p>📍 Location: Thakurgaon / Online</p>
+                </div>
+
+            </div>
+
+            <!-- Extra Trust Line -->
+            <p class="text-gray-500 text-sm mt-6">
+                ⚠ Only limited students নেওয়া হবে যাতে proper support দেওয়া যায়
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- 🔻 Footer -->
+    <footer class="bg-[#0b0f19] border-t border-white/10 py-12 px-6">
+
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-10">
+
+            <!-- Brand -->
+            <div>
+                <h2 class="text-xl font-semibold mb-4">
+                    Shiem<span class="text-green-400">Academy</span>
+                </h2>
+                <p class="text-gray-400 text-sm">
+                    Practical web design course for Polytechnic students. <br>
+                    Learn → Build → Earn 🚀
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                <ul class="space-y-2 text-gray-400 text-sm">
+                    <li><a href="#" class="hover:text-white transition">Home</a></li>
+                    <li><a href="#modules" class="hover:text-white transition">Modules</a></li>
+                    <li><a href="#pricing" class="hover:text-white transition">Pricing</a></li>
+                    <li><a href="#faq" class="hover:text-white transition">FAQ</a></li>
+                    <li><a href="#contact" class="hover:text-white transition">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact / Social -->
+            <div>
+                <h3 class="text-lg font-semibold mb-4">Contact</h3>
+                <ul class="space-y-2 text-gray-400 text-sm">
+                    <li>📞 01820010217</li>
+                    <li>📧 shiemofficial222@gmail.com</li>
+                    <li>📍 Thakurgaon / Online</li>
+                </ul>
+
+                <!-- Social -->
+                <div class="flex gap-4 mt-4">
+                    <a href="https://www.facebook.com/shiemtech" class="hover:text-green-400 transition">Facebook</a>
+                    <a href="https://www.instagram.com/tech_shiem/"
+                        class="hover:text-green-400 transition">Instagram</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bottom -->
+        <div class="text-center text-gray-500 text-sm mt-10 border-t border-white/10 pt-6">
+            © 2026 Shiem Academy. All rights reserved.
+        </div>
+
+    </footer>
+
+
+    <!-- Toggle Script -->
+    <script>
+        const loader = document.getElementById("loader");
+
+        function hideLoader() {
+            if (!loader) return;
+
+            loader.style.opacity = "0";
+            loader.style.transition = "opacity 0.5s ease";
+
+            setTimeout(() => {
+                loader.style.display = "none";
+            }, 500);
+        }
+
+        // 🔹 Runs when DOM is ready (faster)
+        document.addEventListener("DOMContentLoaded", () => {
+            setTimeout(hideLoader, 1200);
+        });
+
+        // 🔹 Backup (in case DOMContentLoaded fails)
+        window.addEventListener("load", () => {
+            setTimeout(hideLoader, 1200);
+        });
+
+        // 🔹 Ultimate fallback (mobile safety)
+        setTimeout(hideLoader, 3000);
+
+
+        const menuBtn = document.getElementById("menuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+        const hamburger = document.getElementById("hamburger");
+        const closeIcon = document.getElementById("closeIcon");
+        const navbar = document.getElementById("navbar");
+
+        let isOpen = false;
+
+        // Toggle menu
+        menuBtn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            isOpen = !isOpen;
+
+            if (isOpen) {
+                mobileMenu.classList.remove("opacity-0", "pointer-events-none", "translate-y-[-10px]");
+                mobileMenu.classList.add("opacity-100", "translate-y-0");
+
+                hamburger.classList.add("hidden");
+                closeIcon.classList.remove("hidden");
+            } else {
+                closeMenu();
+            }
+        });
+
+        function closeMenu() {
+            isOpen = false;
+            mobileMenu.classList.add("opacity-0", "pointer-events-none", "translate-y-[-10px]");
+            mobileMenu.classList.remove("opacity-100", "translate-y-0");
+
+            hamburger.classList.remove("hidden");
+            closeIcon.classList.add("hidden");
+        }
+
+        // Click outside closes menu
+        document.addEventListener("click", (e) => {
+            if (isOpen && !mobileMenu.contains(e.target) && !menuBtn.contains(e.target)) {
+                closeMenu();
+            }
+        });
+
+        // Click link closes menu
+        document.querySelectorAll(".menu-link").forEach(link => {
+            link.addEventListener("click", closeMenu);
+        });
+
+        // Navbar scroll effect
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add("backdrop-blur-xl", "bg-white/5", "border-b", "border-white/10");
+                navbar.classList.remove("bg-[#0b0f19]");
+            } else {
+                navbar.classList.remove("backdrop-blur-xl", "bg-white/5", "border-b", "border-white/10");
+                navbar.classList.add("bg-[#0b0f19]");
+            }
+        });
+
+        const faqBtns = document.querySelectorAll(".faq-btn");
+
+        faqBtns.forEach(btn => {
+            btn.addEventListener("click", () => {
+                const content = btn.nextElementSibling;
+                const icon = btn.querySelector(".icon");
+
+                // Close others
+                document.querySelectorAll(".faq-content").forEach(item => {
+                    if (item !== content) {
+                        item.style.maxHeight = null;
+                        item.previousElementSibling.querySelector(".icon").textContent = "+";
+                    }
+                });
+
+                // Toggle current
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                    icon.textContent = "+";
+                } else {
+                    content.style.maxHeight = content.scrollHeight + "px";
+                    icon.textContent = "−";
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>
